@@ -8,13 +8,13 @@ This repo is the dataset behind that wall: character cards that give an LLM ever
 
 ## Vision
 
-We started with 9 women, grew to 24, and are now at 36 — 32 of them on the wall. Next milestone: 48, then 100+.
+We started with 9 women, grew to 24, and are now at 44 — 40 of them on the wall. Next milestone: 48, then 100+.
 
 The goal: a comprehensive, open-source library of history's most remarkable women — scientists, rulers, artists, activists, thinkers — each with Wikipedia-verified facts detailed enough to power a believable, respectful AI conversation. Anyone can use it. Anyone can contribute.
 
 ## The women
 
-Currently **36 character cards** (32 on the wall), spanning 4,000+ years and 6 continents:
+Currently **44 character cards** (40 on the wall), spanning 4,000+ years and 6 continents:
 
 | ID | Name | Era | Place |
 |----|------|-----|-------|
@@ -26,6 +26,7 @@ Currently **36 character cards** (32 on the wall), spanning 4,000+ years and 6 c
 | `bertha-lutz` | Bertha Lutz | 1894–1976 | Brazil · São Paulo · Rio de Janeiro · Paris · San Francisco |
 | `catherine-the-great` | Catherine the Great 叶卡捷琳娜大帝 † | 1729–1796 | Russian Empire |
 | `ching-shih` | Zheng Yi Sao 郑一嫂 † | 1775–1844 | Qing China |
+| `charlotte-maxeke` | Charlotte Maxeke | c. 1871–1939 | South Africa · Wilberforce, Ohio |
 | `clara-zetkin` | Clara Zetkin | 1857–1933 | Germany · Zurich · Paris · Stuttgart · Berlin · Moscow |
 | `cleopatra` | Cleopatra VII Philopator † | 69–30 BC | Ptolemaic Egypt |
 | `elizabeth-garrett-anderson` | Elizabeth Garrett Anderson | 1836–1917 | Victorian & Edwardian England · London · Aldeburgh |
@@ -33,26 +34,33 @@ Currently **36 character cards** (32 on the wall), spanning 4,000+ years and 6 c
 | `florence-nightingale` | Florence Nightingale | 1820–1910 | Victorian England |
 | `frida-kahlo` | Frida Kahlo | 1907–1954 | Mexico |
 | `funmilayo-ransome-kuti` | Funmilayo Ransome-Kuti | 1900–1978 | Abeokuta · Lagos, Nigeria |
+| `gabriela-mistral` | Gabriela Mistral | 1889–1957 | Chile · Mexico · New York |
 | `harriet-tubman` | Harriet Tubman | c. 1822–1913 | United States |
 | `hedy-lamarr` | Hedy Lamarr † | 1914–2000 | Austria · United States |
 | `huda-shaarawi` | Huda Sha'arawi هدى شعراوي | 1879–1947 | Egypt under British occupation · Cairo · Rome |
 | `hypatia` | Hypatia (Ὑπατία) | c. 350–415 AD | Alexandria |
 | `junko-tabei` | Junko Tabei 田部井淳子 | 1939–2016 | Japan |
+| `kartini` | Raden Ajeng Kartini | 1879–1904 | Jepara · Rembang, Java |
 | `kate-sheppard` | Kate Sheppard | c. 1847–1934 | Colonial New Zealand · Christchurch |
 | `lin-huiyin` | Lin Huiyin 林徽因 | 1904–1955 | China |
 | `lin-qiaozhi` | Lin Qiaozhi 林巧稚 | 1901–1983 | China · Gulangyu, Xiamen · Beijing |
+| `lise-meitner` | Lise Meitner | 1878–1968 | Vienna · Berlin · Stockholm |
 | `marie-curie` | Maria Skłodowska-Curie (Marie Curie) | 1867–1934 | Warsaw · Paris |
 | `mary-wollstonecraft` | Mary Wollstonecraft | 1759–1797 | England |
 | `maya-angelou` | Maya Angelou | 1928–2014 | United States |
 | `olympe-de-gouges` | Olympe de Gouges | 1748–1793 | Montauban · Paris, Revolutionary France |
+| `rani-lakshmi-bai` | Rani Lakshmi Bai रानी लक्ष्मीबाई | c. 1828–1858 | Jhansi, North India |
 | `rosalind-franklin` | Rosalind Elsie Franklin | 1920–1958 | London · Paris · London |
 | `ruth-bader-ginsburg` | Ruth Bader Ginsburg | 1933–2020 | United States |
+| `savitribai-phule` | Savitribai Phule सावित्रीबाई फुले | 1831–1897 | Pune, British India |
 | `shirley-chisholm` | Shirley Chisholm | 1924–2005 | United States · Brooklyn, New York · Washington, D.C. |
 | `simone-de-beauvoir` | Simone de Beauvoir | 1908–1986 | France |
+| `sofia-kovalevskaya` | Sofia Kovalevskaya Софья Ковалевская | 1850–1891 | Moscow · Berlin · Stockholm |
 | `sojourner-truth` | Sojourner Truth | c. 1797–1883 | United States |
 | `sor-juana` | Sor Juana Inés de la Cruz | 1648 or 1651–1695 | Viceroyalty of New Spain · Nepantla · Mexico City |
 | `wangari-maathai` | Wangari Maathai | 1940–2011 | Kenya |
 | `wu-zetian` | Wu Zetian 武则天 | 624–705 AD | Tang China |
+| `zaha-hadid` | Zaha Hadid زها حديد | 1950–2016 | Baghdad · London |
 | `zheng-yuxiu` | Zheng Yuxiu 郑毓秀 | 1891–1959 | Republican China · Paris · Shanghai |
 
 † `on_wall: false` — kept in the dataset, not currently shown on the Half the Sky wall.
@@ -165,7 +173,7 @@ Open an issue titled "Suggest: [Name]" with a brief note on why she belongs on t
 
 ## Source integrity
 
-Every card now carries a `sources` array. Previously the dataset claimed Wikipedia verification but shipped no links, so nothing could be checked by a reader. That gap was closed in August 2026 — **66 sources across 24 cards** — and the dataset now carries **213 sources across 36 cards**, every URL HTTP-checked. Twelve of them (British Museum, Britannica, Library of Congress, Smithsonian, Science Museum, NGA, Wiley, ResearchGate) block automated requests and return 403; those were confirmed by opening them in a real browser and are flagged with a `note`.
+Every card now carries a `sources` array. Previously the dataset claimed Wikipedia verification but shipped no links, so nothing could be checked by a reader. That gap was closed in August 2026 — **66 sources across 24 cards** — and the dataset now carries **318 sources across 44 cards**, every URL HTTP-checked. Some sites (British Museum, Britannica, Library of Congress, Smithsonian, Science Museum, NGA, Wiley, ResearchGate, SciELO, Academia, The Guardian) block automated requests and return 403; those were confirmed by opening them in a real browser.
 
 We do not invent, embellish, or speculate. Where a claim is contested, the card keeps the hedge rather than picking the cleaner-sounding version.
 
@@ -190,11 +198,17 @@ The `boundaries` field still exists to stop models going beyond what is verified
 - **Four cards stepped off the wall.** Cleopatra, Catherine the Great, Zheng Yi Sao and Hedy Lamarr stay in the dataset with `on_wall: false`; the exhibit now selects for women who advanced rights or education and whose achievements were their own. `ching-shih` was renamed to Zheng Yi Sao 郑一嫂 (id unchanged).
 - **Schema** gained `on_wall` and `quote_note`.
 
+### What changed in December 2026
+
+- **Eight new women.** Savitribai Phule, Rani Lakshmi Bai, Raden Ajeng Kartini, Sofia Kovalevskaya, Charlotte Maxeke, Gabriela Mistral, Zaha Hadid and Lise Meitner. Each card went through three passes: a claim-by-claim check by Claude, a second independent check by Codex, and a third that ruled between the two reports and wrote the result into the card. `fact_check.rounds` is 3 on all eight, and each card's `fact_check` lists what changed.
+- **Quotations traced to their source.** The line on Gabriela Mistral's tomb is often quoted as hers; a 2020 study published by Chile's Museo Nacional de Bellas Artes traces it to a telegram the sculptor Laura Rodig sent her in 1945. Her card no longer gives it as her words, and quotes her own 1906 essay on women's education instead.
+- **Achievement first.** Kovalevskaya's card says what her prize paper solved, not only its title; Rani Lakshmi Bai's records, from her own letters, how she governed Jhansi in 1857–58.
+
 ## 中文说明
 
 **Women on the Wall** 是一个开放的历史女性数据集，为 AI 角色对话设计。每位女性一张 JSON 角色卡，包含可核查的生平事实、说话方式、示例对话与行为边界，供任何聊天机器人、教育工具或游戏使用。
 
-目前 **36 张卡**（其中 32 位在 Half the Sky 的墙上），**213 条来源**，每个链接都验活过。
+目前 **44 张卡**（其中 40 位在 Half the Sky 的墙上），**318 条来源**，每个链接都验活过。
 
 ### 2026 年 8 月这轮核查改了什么
 
@@ -216,6 +230,12 @@ The `boundaries` field still exists to stop models going beyond what is verified
 - **新增 12 位（9 月 17 日，分两批）**：郑毓秀、Olympe de Gouges、Huda Sha'arawi、Kate Sheppard、Funmilayo Ransome-Kuti、Shirley Chisholm；Bertha Lutz、Begum Rokeya、Sor Juana Inés de la Cruz、Clara Zetkin、Elizabeth Garrett Anderson、林巧稚。每位先以一手／官方／学术来源研究（维基百科每张卡至多引一次），再经两轮独立核查后合并；没有官方来源支持的「第一／唯一」一律加限定语。
 - **四张卡退出墙面**：Cleopatra、Catherine the Great、郑一嫂、Hedy Lamarr 保留在数据集中，标记 `on_wall: false`——展览现在只选推动过女性权利或教育、且成就出于自身的女性。`ching-shih` 更名为 Zheng Yi Sao 郑一嫂（id 不变）。
 - **schema** 新增 `on_wall`、`quote_note`。
+
+### 2026 年 12 月改了什么
+
+- **新增 8 位**：萨维特里拜·普勒（Savitribai Phule）、拉克希米·巴伊（Rani Lakshmi Bai）、卡蒂妮（Kartini）、索菲娅·柯瓦列夫斯卡娅、夏洛特·马克塞克（Charlotte Maxeke）、加夫列拉·米斯特拉尔、扎哈·哈迪德、莉泽·迈特纳。每张卡核查三遍：Claude 逐句核查一遍，Codex 独立再查一遍，第三遍在两份报告之间裁决并写回卡片。八张卡的 `fact_check.rounds` 都是 3，各自的 `fact_check` 记录了改动。
+- **引语追到出处**：米斯特拉尔墓碑上那句话常被当作她本人的话；智利国家美术馆 2020 年发表的一项研究，把它追溯到雕塑家劳拉·罗迪格 1945 年发给她的一封电报。她的卡片不再把这句当作她的话，改引她 1906 年论妇女教育的文章。
+- **成就放在前面**：柯瓦列夫斯卡娅的卡片写明她的获奖论文解决了什么，而不只是题目；拉克希米·巴伊的卡片依据她本人的信件，记下她 1857–58 年如何治理章西。
 
 ### 想贡献？
 
